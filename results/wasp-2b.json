@@ -1,0 +1,84 @@
+{
+  "target": "WASP-2 b",
+  "observation_date_local": "2018-06-23",
+  "analysis_date": "2026-12-01",
+  "source": "MicroObservatory archival data via NASA Exoplanet Watch",
+  "observer_code": "RPGA",
+  "secondary_observer_code": "MOBS",
+  "software": "EXOTIC v4.3.2.dev224+gb24c14135.d20261201",
+  "submission": {
+    "database": "AAVSO Exoplanet Database",
+    "date": "2026-12-01",
+    "status": "upload successful (user-reported); public listing and scientific acceptance not independently verified"
+  },
+  "images": {
+    "science": 78,
+    "dark": 2,
+    "exposure_seconds": 60,
+    "detector_width_px": 650,
+    "detector_height_px": 500,
+    "filter": "CV"
+  },
+  "photometry": {
+    "retained_points": 72,
+    "raw_ratio_outliers": 2,
+    "baseline_window_exclusions": 3,
+    "residual_outliers": 1,
+    "target_xy": [
+      340,
+      165
+    ],
+    "comparison_xy": [
+      373,
+      230
+    ],
+    "aperture_px": 4.64,
+    "annulus_parameter_px": 11.89
+  },
+  "published_inputs": {
+    "period_days": 2.15222216,
+    "period_uncertainty_days": 1.3e-7,
+    "radius_ratio": 0.1283,
+    "radius_ratio_uncertainty": 0.00097,
+    "scaled_semimajor_axis": 8.08,
+    "scaled_semimajor_axis_uncertainty": 0.12,
+    "inclination_deg": 84.81,
+    "inclination_uncertainty_deg": 0.17,
+    "eccentricity": 0,
+    "expected_mid_transit_bjd_tdb": 2458293.80743784,
+    "expected_duration_min": 105.6
+  },
+  "fit": {
+    "mid_transit_bjd_tdb": 2458293.8016,
+    "mid_transit_uncertainty_days": 0.0054,
+    "radius_ratio": 0.108,
+    "radius_ratio_uncertainty_model_plus_red_noise": 0.017,
+    "scaled_semimajor_axis": 7.87,
+    "scaled_semimajor_axis_uncertainty": 0.26,
+    "observable_depth_percent": 1.21,
+    "observable_depth_uncertainty_percentage_points": 0.27,
+    "area_depth_percent": 1.17,
+    "area_depth_uncertainty_percentage_points": 0.38,
+    "duration_days": 0.0745,
+    "duration_uncertainty_days": 0.0048,
+    "inclination_fixed_deg": 84.81,
+    "duration_prior_applied": true,
+    "red_noise_included_in_radius_ratio_uncertainty": true
+  },
+  "quality": {
+    "classification": "MARGINAL",
+    "ktmf": 3.67,
+    "ktmf_max": 5,
+    "delta_bic": 9.86,
+    "delta_chi_square": 18.41,
+    "eebls_snr": 4.1,
+    "residual_scatter_percent": 1.161,
+    "uncertainty_inflation_factor": 1.738,
+    "pre_transit_points": 15,
+    "in_transit_points": 35,
+    "post_transit_points": 22,
+    "detector_flagged_pixels": 1275
+  },
+  "runtime_seconds": 791.27,
+  "provenance": "Transcribed from the final EXOTIC reduction log and AAVSO export; no independent refit."
+}

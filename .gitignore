@@ -1,0 +1,20 @@
+# Raw observations and private local outputs
+*.fits
+*.fits.gz
+*.fit
+*.fit.gz
+*.zip
+*.log
+AAVSO_Files/
+AAVSO_*.txt
+EXOTIC/
+*_output/
+inits.json
+*_certificate.png
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.DS_Store
